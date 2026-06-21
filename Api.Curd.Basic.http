@@ -1,0 +1,6 @@
+@Api.Curd.Basic_HostAddress = http://localhost:5237
+
+GET {{Api.Curd.Basic_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
